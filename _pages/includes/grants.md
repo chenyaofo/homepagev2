@@ -32,7 +32,7 @@ National-level Government-funded Research Project, *Principal Investigator of a 
  - Young Scientists Fund (C) of the National Natural Science Foundation of China (国自然青年基金), Government-funde Research Projects, Principle Investigator, 2027-2029
  - Regional Innovation and Development Joint Fund of the National Natural Science Foundation of China (国自然区域联合基金，课题负责人), Government-funde Research Projects, *Principal Investigator of the Research Task*, 2026-2029
  - National-Level Confidential Research Project, Government-funded Research Project, *Principal Investigator*
- - Industry-Sponsored Research Project (横向科研项目), Industry-funded Research Project, *Principal Investigator*, 2027–2029
  - General Program of GuangDong Basic and Applied Basic Research Foundation (广东省面上), Government-funde Research Projects, *Principle Investigator*, 2026-2028
  - Postdoctoral Research Project Funding of Guangzhou (广州市博士后启动项目), Government-funde Research Projects, *Principle Investigator*, 2025-2026
+ - Industry-Sponsored Research Project (横向科研项目), Industry-funded Research Project, *Principal Investigator*, 2027–2029
  - Postdoctoral Fellowship Program of CPSF (C) (博士后国资助计划C), Government-funde Fellowship Program, *Awardee*, 2025
