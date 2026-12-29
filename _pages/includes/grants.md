@@ -35,5 +35,4 @@ National-level Government-funded Research Project, *Principal Investigator of a 
  - General Program of GuangDong Basic and Applied Basic Research Foundation (广东省面上), Government-funded Research Projects, *Principal Investigator*, 2026-2028
  - Postdoctoral Research Project Funding of Guangzhou (广州市博士后启动项目), Government-funded Research Projects, *Principal Investigator*, 2025-2026
  - Industry-Sponsored Research Project (横向科研项目), Industry-funded Research Project, *Principal Investigator*, 2027–2029
- - Postdoctoral Fellowship Program of CPSF (C) (博士后国资助计划C), Government-funded Fellowship Program, *Awardee*, 2025
- - Postdoctoral Research Performance Evaluation Funding (Tier II) (博士后科研业绩评估考核二档资助), Government-funded Research Award, *Awardee*, 2026
+
